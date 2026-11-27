@@ -11,7 +11,7 @@
 </a>
 
 <a href="https://www.risunity.my.id/">
-  <p website />
+  <img src="https://img.shields.io/badge/Website-risunity.my.id-000000?style=flat&logo=googlechrome&logoColor=white" alt="Website" />
 </a>
 
 </div>
